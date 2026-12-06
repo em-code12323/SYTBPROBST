@@ -122,7 +122,7 @@ sl{the westin alexandria old town}
 ```
 
 # task 9
-add picture 7 ![Alternative text description](video.mp4)
+add video 7 ![Alternative text description](video.mp4)
 ```
 What is the name of the hotel that my friend stayed in a few years ago?
 sl{novotel singapore clarke quay}
